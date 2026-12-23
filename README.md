@@ -210,11 +210,11 @@ Professional portfolio with Three.js 3D background, GSAP scroll animations, dark
 ### ⚡ Latest Activity
 
 <!--START_SECTION:activity-->
+🚀 Pushed to [afridi017/RVA](https://github.com/afridi017/RVA)
 ✨ Created [afridi017/RVA](https://github.com/afridi017/RVA)
 🔀 PR in [afridi017/RVA](https://github.com/afridi017/RVA)
 🔀 PR in [afridi017/Noor-s-Little-WondeVerse](https://github.com/afridi017/Noor-s-Little-WondeVerse)
 ✨ Created [afridi017/aegis-linux](https://github.com/afridi017/aegis-linux)
-⭐ Starred [morluto/rea](https://github.com/morluto/rea)
 <!--END_SECTION:activity-->
 
 ---
