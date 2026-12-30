@@ -210,11 +210,11 @@ Professional portfolio with Three.js 3D background, GSAP scroll animations, dark
 ### ⚡ Latest Activity
 
 <!--START_SECTION:activity-->
+✨ Created [afridi017/fairdeal-ai](https://github.com/afridi017/fairdeal-ai)
 🚀 Pushed to [afridi017/fairdeal-ai](https://github.com/afridi017/fairdeal-ai)
 🚀 Pushed to [afridi017/levanter](https://github.com/afridi017/levanter)
 🚀 Pushed to [afridi017/omni-projects](https://github.com/afridi017/omni-projects)
 🚀 Pushed to [afridi017/for_noor_comfort](https://github.com/afridi017/for_noor_comfort)
-✨ Created [afridi017/for_noor_comfort](https://github.com/afridi017/for_noor_comfort)
 <!--END_SECTION:activity-->
 
 ---
